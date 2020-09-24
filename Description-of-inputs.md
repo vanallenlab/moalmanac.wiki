@@ -171,3 +171,27 @@ Required fields can be changed from their default expectations by editing the ap
 - `Protein_Change`, protein change associated with the variant using the one-letter amino-acid codes. 
 - `t_ref_count`, number of reference alleles observed at genomic position
 - `t_alt_count`, number of alternate alleles observed at genomic position
+
+## Microsatellite status
+`--ms_status` is a categorical input for microsatellite status, anticipating one of four options: 
+- `--unknown`, when status is unknown
+- `--mss` for microsatellite stable tumors, MSS
+- `--msil` for microsatellite instability "low", MSI-L
+- `--msih` for microsatellite instability "high", MSI-H 
+
+Microsatellite status is reported in the clinical actionability report. 
+
+## Purity
+`--purity` anticipates a float value between 0.0 and 1.0 for the reported tumor purity. This is just used for reporting in the clinical actionability report.
+
+## Ploidy
+`--purity` anticipates a float value for the reported tumor ploidy. This is just used for reporting in the clinical actionability report.
+
+## Whole genome doubling
+`--wgd` is a boolean argument that, when passed, is interpreted as the tumor harboring a whole-genome doubling event. If passed, MOAlmanac will match against relevant assertions. 
+
+## Disable matchmaking
+`--disable_matchmaking` removes patient-to-cell line matchmaking from being included in the actionability report. 
+
+## Description
+`--description` is a string input that is generally a free text field for users to enter any additional comments. 
