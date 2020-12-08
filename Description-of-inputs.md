@@ -32,7 +32,7 @@ Required fields can be changed from their default expectations by editing the ap
 - `Chromosome`, chromosome of the variant
 - `Start_position`, genomic start position of the variant
 - `End_position`, genomic end position of the variant
-- `Reference_allele`, reference allele at the genomic location
+- `Reference_Allele`, reference allele at the genomic location
 - `Tumor_Seq_Allele1`, alternate allele at the genomic location
 - `Tumor_Seq_Allele2`, second allele at the genomic location (will be the same as `Reference_Allele` for SNVs)
 - `Tumor_Sample_Barcode`, string associated with the tumor profile
