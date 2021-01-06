@@ -1,1 +1,1 @@
-Documentation has been moved to the [docs](docs/) folder within this repository. 
+Documentation has been moved to the [docs](https://github.com/vanallenlab/moalmanac/tree/main/docs) folder within this repository. 
